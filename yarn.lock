@@ -1081,7 +1081,7 @@ __metadata:
     is-ci: "npm:4.1.0"
     lefthook: "npm:2.1.10"
     lint-staged: "npm:17.0.8"
-    marked: "npm:18.0.6"
+    marked: "npm:18.4.4"
     mock-cwd: "npm:1.0.0"
     npm-run-all2: "npm:9.0.2"
     open: "npm:11.0.4"
@@ -5304,12 +5304,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:18.0.6":
-  version: 18.0.6
-  resolution: "marked@npm:18.0.6"
+"marked@npm:18.4.4":
+  version: 18.4.4
+  resolution: "marked@npm:18.4.4"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/85827aa9d7293b0eb5470c40bb0f60bdbd4a1d6647cfce3602afaa3b8e42ed229c74d1d61d3c41d4e7822d56df179862da970f2e11012e94c1a788387e69d36d
+  checksum: 10c0/5601f49a977871485f63e164c7742d1ffbe266ac776981e4e7afcc8df50b8458d68f4cb049070171322f687a4f3d2bf4f6b4cdad60d33243fc61095f41ffaafa
   languageName: node
   linkType: hard
 
